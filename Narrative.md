@@ -32,5 +32,5 @@ and still holds some power from the dragon.
 In the present day, (2150) there has been a rising group of people called "The Cull" who have become corrupted by greed,
 seeking to find the power of Naru and use it to "cleanse" the city of "Unholy souls".
 
-Sneaky outcast Ren Bataar finds himself being hunted down through the streets.
+Sneaky societal outcast Ren Bataar finds himself being hunted down through the streets.
 In an attempt to escape capture, he runs into the market on Naru street.
