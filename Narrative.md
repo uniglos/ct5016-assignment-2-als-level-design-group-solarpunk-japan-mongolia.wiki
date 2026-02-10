@@ -1,7 +1,7 @@
 # Characters
 Ren Bataar - The Hero
 
-Hapryuujin Crystal Dragon Scale - Herald
+Naru Crystal Dragon Scale - Herald
 
 Madam Narangerel - Mentor
 
