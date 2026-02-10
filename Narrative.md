@@ -3,13 +3,12 @@ Ren Bataar - The Hero
 
 Hapryuujin Crystal Dragon Scale - Herald
 
-## The Cull
+The Cull:
 Threshold Guardians - Emperor Kaitzu's Samurai Grunts
+Nergüi - Shape-Shifter and 2nd in command.
 Emperor Kaitzu - The Shadow
 
 Madam Narangerel - Mentor
-
-Nergüi - Shape-Shifter
 
 Akuma - Trickster
 
