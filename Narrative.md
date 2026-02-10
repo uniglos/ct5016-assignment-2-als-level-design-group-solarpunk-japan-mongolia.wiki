@@ -25,9 +25,12 @@ Since then, a festival takes place in the city every 10 years and a large part o
 set up on Naru Street which is named after the dragon.
 At the end of the street stands the temple tower.
 
-A legend is spread across the city that a piece of the dragon is still out there somewhere.
-While hiking, the protagonist, Ren, discovers a crystal scale that used to be part of Naru
-and still holds some power from the dragon.
+Mischievous teen, Ren doesn't have much hope for his future after the death of both his parents
+but the one thing that keeps him going is the legend spread across the city.
+A legend that a piece of the dragon is still out there somewhere.
+
+One day, while hiking up Mount Ashan, he discovers what the legend spoke of.
+A crystal scale that used to be part of Naru and still holds ancient power.
 
 # Story (Events of the game)
 
