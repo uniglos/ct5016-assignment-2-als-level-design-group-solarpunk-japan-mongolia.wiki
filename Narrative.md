@@ -1,11 +1,10 @@
 ## Characters
 Ren Bataar - The Hero
 
-Hapryuujin Crystal  Dragon Scale - Herald
-(The hero discovers it in the beginning and has it stolen from him.)
+Hapryuujin Crystal Dragon Scale - Herald
 
+## The Cull
 Threshold Guardians - Emperor Kaitzu's Samurai Grunts
-
 Emperor Kaitzu - The Shadow
 
 Madam Narangerel - Mentor
@@ -29,8 +28,10 @@ While hiking, the protagonist, Ren, discovers a crystal scale that used to be pa
 and still holds some power from the dragon.
 
 ## Story (Events of the game)
+
 In the present day, (2150) there has been a rising group of people called "The Cull" who have become corrupted by greed,
 seeking to find the power of Naru and use it to "cleanse" the city of "unholy souls".
 
 Sneaky societal outcast Ren Bataar finds himself being hunted down through the streets.
 In an attempt to escape capture, he runs into the market on Naru street.
+Unfortunately he trips up and drops the scale and it's then stolen by The Cull who vanish in a crowd.
