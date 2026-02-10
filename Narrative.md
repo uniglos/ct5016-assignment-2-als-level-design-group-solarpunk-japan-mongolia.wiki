@@ -8,6 +8,7 @@ Madam Narangerel - Mentor
 Akuma - Trickster
 
 The Cull:
+
 Threshold Guardians - Emperor Kaitzu's Samurai Grunts
 
 Nergüi - Shape-Shifter and 2nd in command.
