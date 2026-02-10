@@ -14,7 +14,7 @@ Nergüi - Shape-Shifter
 
 Akuma - Trickster
 
-## Story Context (Indirectly told through the game)
+## Story Context (Implied via world design)
 
 In Japongolia, the citizens of Kairo city worship Naru which is a mythical dragon with the power of the sun.
 2000 years ago, it is said that the dragon protected the developing village from the cataclysmic eruption of
@@ -28,7 +28,7 @@ A legend is spread across the city that a piece of the dragon is still out there
 While hiking, the protagonist, Ren, discovers a crystal scale that used to be part of Naru
 and still holds some power from the dragon.
 
-## Story
+## Story (Events of the game)
 In the present day, (2150) there has been a rising group of people called "The Cull" who have become corrupted by greed,
 seeking to find the power of Naru and use it to "cleanse" the city of "unholy souls".
 
