@@ -7,7 +7,7 @@ Madam Narangerel - Mentor
 
 Akuma - Trickster
 
-## The Cull:
+## The Cull
 
 Emperor Kaitzu's Samurai Grunts (Threshold guardians)
 
