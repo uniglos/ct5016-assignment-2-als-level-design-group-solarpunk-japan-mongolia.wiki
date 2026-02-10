@@ -9,9 +9,9 @@ Akuma - Trickster
 
 The Cull:
 
-Threshold Guardians - Emperor Kaitzu's Samurai Grunts
+Emperor Kaitzu's Samurai Grunts (Threshold guardians)
 
-Nergüi - Shape-Shifter and 2nd in command.
+Nergüi - Shape-Shifter and second in command.
 
 Emperor Kaitzu - The Shadow
 
