@@ -36,4 +36,4 @@ seeking to find the power of Naru and use it to "cleanse" the city of "unholy so
 
 Sneaky societal outcast Ren Bataar finds himself being hunted down through the streets.
 In an attempt to escape capture, he runs into the market on Naru street.
-Unfortunately he trips up and drops the scale and it's then stolen by The Cull who vanish in a crowd.
+Unfortunately he trips up and drops the scale which is then stolen by The Cull who vanish into a crowd.
