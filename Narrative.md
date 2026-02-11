@@ -47,3 +47,4 @@ In the process of doing so, an unhelpful marketeer (Akuma) recognizes the wanted
 Eventually, Ren trips and drops the Naru Crystal which the samurai grunts take and deliver to the Emperor at the High Temple.
 Ren finds a weapon and makes his way to the Temple to retrieve what has been taken from him.
 Unfortunately he trips up and drops the scale which is then stolen by the samurai grunts who vanish into a crowd.
+Ren finds a weapon and makes his way to the Temple to retrieve what has been taken from him.
