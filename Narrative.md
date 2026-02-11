@@ -41,4 +41,8 @@ Sneaky societal outcast Ren Bataar (21) finds himself being hunted down through 
 In an attempt to escape capture, he runs into the market on Naru street.
 He bumps into a familiar face.
 Madam Narangerel, an old friend of his parents is working at one of the stalls.
-Unfortunately he trips up and drops the scale which is then stolen by The Cull who vanish into a crowd.
+She takes pity on his situation and offers to help him in return for doing some tasks.
+In the process of doing so, an unhelpful marketeer (Akuma) recognizes the wanted Ren, alerting the samurai grunts Ren must now run from, scaling over market tops and through alleys.
+Eventually, Ren trips and drops the Naru Crystal which the samurai grunts take and deliver to the Emperor at the High Temple.
+Ren finds a weapon and makes his way to the Temple to retrieve what has been taken from him.
+Unfortunately he trips up and drops the scale which is then stolen by the samurai grunts who vanish into a crowd.
