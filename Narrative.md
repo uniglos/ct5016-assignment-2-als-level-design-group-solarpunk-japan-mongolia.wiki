@@ -39,7 +39,6 @@ seeking to find the power of Naru and use it to "cleanse" the city of "unholy so
 
 Sneaky societal outcast Ren Bataar (21) finds himself being hunted down through the streets.
 In an attempt to escape capture, he runs into the market on Naru street.
-Unfortunately he trips up and drops the scale which is then stolen by The Cull who vanish into a crowd.
-
-Frustrated, Ren bumps into a familiar face.
+He bumps into a familiar face.
 Madam Narangerel, an old friend of his parents is working at one of the stalls.
+Unfortunately he trips up and drops the scale which is then stolen by The Cull who vanish into a crowd.
