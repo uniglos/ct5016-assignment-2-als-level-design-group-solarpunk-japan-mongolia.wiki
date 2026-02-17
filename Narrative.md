@@ -23,7 +23,7 @@ the nearby volcano, Mount Ashan, before seemingly disappearing, never to be seen
 
 Since then, a festival takes place in the city every 10 years and a large part of it is a market that the citizens
 set up on Naru Street which is named after the dragon.
-At the end of the street stands the temple tower.
+At the end of the street stands the high temple.
 
 Mischievous teen, Ren doesn't have much hope for his future after the death of both his parents
 but the one thing that keeps him going is the legend spread across the city.
