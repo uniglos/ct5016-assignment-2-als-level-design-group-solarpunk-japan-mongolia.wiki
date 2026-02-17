@@ -37,6 +37,7 @@ A crystal scale that used to be part of Naru and still holds ancient power.
 In the present day, (2150) there has been a rising group of people called "The Cull" who have become corrupted by greed,
 seeking to find the power of Naru and use it to "cleanse" the city of "unholy souls".
 
+## Level 1
 Sneaky societal outcast Ren Bataar (21) finds himself being hunted down through the streets.
 In an attempt to escape capture, he runs into the market on Naru street.
 He bumps into a familiar face.
