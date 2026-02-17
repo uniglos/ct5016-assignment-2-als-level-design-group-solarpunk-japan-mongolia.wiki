@@ -15,6 +15,13 @@ Ren speaks with a elderly marketeer woman (Madam Naragerel) who takes pity on Re
 In the process of acquiring the item Madam Naragerel requested, an unhelpful marketeer (Akuma) recognizes the wanted Ren, alerting the samurai grunts Ren must now run from, scaling over market tops and through alleys. Eventually, Ren trips and drops the Naru Crystal which the samurai grunts take and deliver to the Emperor at the High Temple. 
 ### Prepare for Level 2
 Ren finds a weapon and makes his way to the Temple to retrieve what has been taken from him. Each weapon can unlock a different entrance.
+### Weapons
+#### Axe
+The axe is a heavy but slower hitter able to deal high damage. The axe provides access to the underground area of the Temple by cutting through the wooden boards.
+#### Gun
+The gun is a ranged weapon that requires ammunition found in later parts of the level. The gun is bale to shoot the lock of the front door opening the main area of the Temple.
+#### Bo Staff
+The bo staff is a fast hitting weapon also housing the ability for the player to jump higher by boosting themself. This allows the player to access the higher window entrance to the Temple.
 
 ## Plot Point Diagram
 <img width="1048" height="1024" alt="image" src="https://github.com/user-attachments/assets/4025fe3b-1051-4251-bc7f-2be6d9b16fd2" />
