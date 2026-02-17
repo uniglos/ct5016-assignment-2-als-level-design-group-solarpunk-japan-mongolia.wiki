@@ -19,5 +19,9 @@ Ren finds a weapon and makes his way to the Temple to retrieve what has been tak
 ## Plot Point Diagram
 <img width="1048" height="1024" alt="image" src="https://github.com/user-attachments/assets/4025fe3b-1051-4251-bc7f-2be6d9b16fd2" />
 
-# Node Map
+# Layout
+## Node Map
 <img width="1048" height="512" alt="image" src="https://github.com/user-attachments/assets/6629078e-9088-47d8-92ad-18fe8fefdec4" />
+
+## Top Down Map
+<img width="786" height="1115" alt="image" src="https://github.com/user-attachments/assets/e8498510-395a-47b8-8c38-349a43bf75b2" />
