@@ -26,7 +26,7 @@ The bo staff is a fast hitting weapon also housing the ability for the player to
 ## Plot Point Diagram
 <img width="1048" height="1024" alt="image" src="https://github.com/user-attachments/assets/4025fe3b-1051-4251-bc7f-2be6d9b16fd2" />
 
-## Node Map
+# Node Map
 ## Part 1
 <img width="1048" height="512" alt="image" src="https://github.com/user-attachments/assets/6629078e-9088-47d8-92ad-18fe8fefdec4" />
 
