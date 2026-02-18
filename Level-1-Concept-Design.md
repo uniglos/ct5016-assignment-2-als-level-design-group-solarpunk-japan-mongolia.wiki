@@ -10,25 +10,32 @@ Ren Bataar (Player) has been entrusted with the Hapryuujin Crystal, a powerful i
 ### Exploring the Market
 The player starts in a semi-busy market place, with marketeers calling out resources useful to the character, trying to stay out of the samurai grunts hunting Ren. 
 ### Solar Panel Puzzle
-Ren speaks with a elderly marketeer woman (Madam Naragerel) who takes pity on Ren's situation and offers to help him in return for fetching something for her and fixing a broken solar panel on the rooftop. 
+Ren speaks with a elderly marketeer woman (Madam Naragerel) who takes pity on Ren's situation and offers to help him in return for fixing a broken solar panel on the rooftop buy rotating mirrors and locating a missing mirror somewhere in the market. 
 ### Samurai Chase
 In the process of acquiring the item Madam Naragerel requested, an unhelpful marketeer (Akuma) recognizes the wanted Ren, alerting the samurai grunts Ren must now run from, scaling over market tops and through alleys. Eventually, Ren trips and drops the Naru Crystal which the samurai grunts take and deliver to the Emperor at the High Temple. 
 ### Prepare for Level 2
 Ren finds a weapon and makes his way to the Temple to retrieve what has been taken from him. Each weapon can unlock a different entrance.
-### Weapons
-#### Axe
+## Weapons
+### Axe
 The axe is a heavy but slower hitter able to deal high damage. The axe provides access to the underground area of the Temple by cutting through the wooden boards.
-#### Gun
+### Gun
 The gun is a ranged weapon that requires ammunition found in later parts of the level. The gun is bale to shoot the lock of the front door opening the main area of the Temple.
-#### Bo Staff
+### Bo Staff
 The bo staff is a fast hitting weapon also housing the ability for the player to jump higher by boosting themself. This allows the player to access the higher window entrance to the Temple.
 
 ## Plot Point Diagram
 <img width="1048" height="1024" alt="image" src="https://github.com/user-attachments/assets/4025fe3b-1051-4251-bc7f-2be6d9b16fd2" />
 
-# Layout
 ## Node Map
+## Part 1
 <img width="1048" height="512" alt="image" src="https://github.com/user-attachments/assets/6629078e-9088-47d8-92ad-18fe8fefdec4" />
 
-## Top Down Map
+## Part 2
+<img width="868" height="512" alt="image" src="https://github.com/user-attachments/assets/26c10d5e-8601-46d9-8079-5d6325724ee9" />
+
+# Top Down Map
+## Part 1
 <img width="786" height="1115" alt="image" src="https://github.com/user-attachments/assets/e8498510-395a-47b8-8c38-349a43bf75b2" />
+
+## Part 2
+<img width="786" height="786" alt="image" src="https://github.com/user-attachments/assets/6a2aee29-2cc5-4bd8-b52b-c8a4c1e3637c" />
