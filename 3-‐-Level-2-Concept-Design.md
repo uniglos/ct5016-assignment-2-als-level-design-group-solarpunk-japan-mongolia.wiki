@@ -1,5 +1,5 @@
 
-## Simple top-down diagram
+## Simple Top Down Map
 <img width="1167" height="653" alt="The Title" src="https://github.com/user-attachments/assets/a4aadb7d-0003-4d75-8095-93f6fa26cfc6" />
 
 <img width="1170" height="658" alt="The Lobby" src="https://github.com/user-attachments/assets/fcec8f8f-1e72-4a66-965b-1b039e6f1625" />
