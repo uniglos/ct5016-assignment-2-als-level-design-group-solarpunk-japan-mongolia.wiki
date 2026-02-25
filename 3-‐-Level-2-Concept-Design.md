@@ -19,23 +19,24 @@ This makes it more unique in comparison to level 1 which has more of a straight 
 The prayer room which is the first room you need to enter is quite easy, simple and introduces enemies.
 
 
-<img width="1166" height="653" alt="The Prayer Room" src="https://github.com/user-attachments/assets/a5e852fc-5e23-4910-876d-56916bcd49db" />
+<img width="1166" height="654" alt="The Prayer Room" src="https://github.com/user-attachments/assets/6f2c5e11-f19b-471c-8506-bcd99161d809" />
 
 
 The holy library has a maze-like layout where you have to avoid enemies with specific movement patterns.
 
 
-<img width="1167" height="655" alt="The Holy Library" src="https://github.com/user-attachments/assets/84bf7150-e34f-420f-9815-8cb4905da03d" />
+<img width="1165" height="654" alt="The Holy Library" src="https://github.com/user-attachments/assets/12ed03da-7376-4b85-aa74-ecb74b35d8a6" />
 
 
 The greenhouse introduces a multiple step procedure to collect the crystal that's not explicitly said to you but that you have to figure out yourself.
 There's only one enemy in this room so you can focus more on getting up to the crystal.
 
 
-<img width="1166" height="654" alt="The Greenhouse" src="https://github.com/user-attachments/assets/0406fde9-5c0b-4467-be79-b9bc2d22d9d2" />
+<img width="1167" height="655" alt="The Greenhouse" src="https://github.com/user-attachments/assets/b67b3b69-2d45-4a4a-91cc-233af789d2ab" />
 
 
-This room bumps up the difficulty with having the most enemies out of all the rooms as well as a crate that you need to push to be able to get up to the elevated platforms. You can use the table as cover.
+This room bumps up the difficulty with having the most enemies out of all the rooms as well as a crate that you need to push to be able to get up to the elevated platforms. You can use the tables as cover.
 
 
-<img width="1167" height="654" alt="The Forge" src="https://github.com/user-attachments/assets/5fd6377f-0dc4-4c06-b808-9bbeda562e7b" />
+<img width="1166" height="656" alt="The Forge" src="https://github.com/user-attachments/assets/7a5bd1ca-e9cc-4fac-9332-05433968da50" />
+
