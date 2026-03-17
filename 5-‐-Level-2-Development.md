@@ -17,7 +17,8 @@ After blocking out the layout for the rest of my initial design, I realised that
 ## Lobby
 
 The lobby is the first room of level 2.
-currently it's quite empty but I will be adding decoration to make it feel more like a real room.
+
+Currently it's quite empty but I will be adding decoration to make it feel more like a real room.
 
 <img width="3417" height="1211" alt="Lobby V1 Screenshot" src="https://github.com/user-attachments/assets/21e5bbc1-e1ed-4d69-94fc-a4f9cdd20fbe" />
 
@@ -29,5 +30,17 @@ This is a forced perspective trick that I have done to give the impression of a 
 Currently you pick up the pistol from this table, however I'm planning for the player to start the level with the pistol already equipped.
 
 <img width="730" height="1206" alt="Weapon Table Screenshot" src="https://github.com/user-attachments/assets/cb2f76d4-1079-4bac-899a-b2be890a6ae0" />
+
+## Hallway
+
+The hallway is the second room of level 2.
+
+Currently it serves as the introduction to guards, just having 1 guard behind a wall.
+This wall is to stop the guard from instantly seeing you.
+Just like the lobby, it is quite barren so I will be adding more decoration.
+
+<img width="1516" height="852" alt="Hallway V1 Screenshot" src="https://github.com/user-attachments/assets/58beac06-a374-4812-81b0-5b96604411e5" />
+
+
 
 
