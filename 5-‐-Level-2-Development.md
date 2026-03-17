@@ -1,8 +1,18 @@
-Here I will document the making of the block out for level 2.
+Here I will document the making of level 2.
 
 Started out by blocking out the basic rooms.
 
 Made the central room with a pillar in the middle and doors for each room.
 
 Currently it's just a simple layout with empty rooms but next I will be adding to these rooms based on the top down map.
+
 <img width="1894" height="853" alt="Lobby Screenshot" src="https://github.com/user-attachments/assets/0a3087e9-33c8-4cc9-8e18-f48794294351" />
+
+After blocking out the layout for the rest of my initial design, I realised that for the first floor, it would play better as a more linear experience before opening up for the second floor.
+
+<img width="1221" height="1206" alt="Floor 1 Screenshot" src="https://github.com/user-attachments/assets/59fd7341-59bb-45ac-b943-171d7166d5e5" />
+
+Inside the lobby, looking out of these windows I've added, you can see a road that seemingly goes on past the horizon.
+This is a forced perspective trick that I have done to give the impression of a road that's longer than it actually is.
+
+<img width="749" height="1129" alt="Forced Perspective Screenshot" src="https://github.com/user-attachments/assets/a3133d63-af5e-481c-88e2-3438b3866d76" />
