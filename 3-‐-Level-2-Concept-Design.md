@@ -6,6 +6,8 @@
 
 
 ## Top Down Map & Playthrough Explanation
+Note: The following design did not end up being used for the level, however the room themes are still being implemented in a different layout.
+
 <img width="1167" height="653" alt="The Title" src="https://github.com/user-attachments/assets/a4aadb7d-0003-4d75-8095-93f6fa26cfc6" />
 
 
