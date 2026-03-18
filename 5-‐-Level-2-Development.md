@@ -8,7 +8,7 @@ Currently it's just a simple layout with empty rooms but next I will be adding t
 
 <img width="1894" height="853" alt="Lobby Screenshot" src="https://github.com/user-attachments/assets/0a3087e9-33c8-4cc9-8e18-f48794294351" />
 
-## Change of plan
+## Change Of Plan
 
 After blocking out the layout for the rest of my initial design, I realised that for the first floor, it would play better as a more linear experience before opening up for the second floor.
 
@@ -16,7 +16,7 @@ After blocking out the layout for the rest of my initial design, I realised that
 
 ## Lobby
 
-The lobby is the first room of level 2.
+The lobby is the first room of level 2 on the first floor.
 
 Currently it's quite empty but I will be adding decoration to make it feel more like a real room.
 
@@ -33,13 +33,22 @@ Currently you pick up the pistol from this table, however I'm planning for the p
 
 ## Hallway
 
-The hallway is the second room of level 2.
+The hallway is the second room of level 2 on the first floor.
 
 Currently it serves as the introduction to guards, just having 1 guard behind a wall.
 This wall is to stop the guard from instantly seeing you.
 Just like the lobby, it is quite barren so I will be adding more decoration.
 
 <img width="1516" height="852" alt="Hallway V1 Screenshot" src="https://github.com/user-attachments/assets/58beac06-a374-4812-81b0-5b96604411e5" />
+
+## Forge
+
+The forge is the third room of level 2 on the first floor.
+The idea was for the player to have to push the cube in order to get up onto the platform, however I realized that I put it too close and so you are actually able to get up without needing to push the block (This will be changed).
+This room is a step up in difficulty from the previous room as there are 2 guards in your way.
+
+<img width="1517" height="839" alt="Forge V1 Screenshot" src="https://github.com/user-attachments/assets/6b4912bf-e6a9-421e-b487-b2d1f6a9ddd3" />
+
 
 
 
