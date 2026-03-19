@@ -10,7 +10,7 @@ Currently it's just a simple layout with empty rooms but next I will be adding t
 
 ## Change Of Plan
 
-After blocking out the layout for the rest of my initial design, I realised that for the first floor, it would play better as a more linear experience before opening up for the second floor.
+After blocking out the layout for the rest of my initial design, I realized that for the first floor, it would play better as a more linear experience before opening up for the second floor.
 
 <img width="1221" height="1206" alt="Floor 1 Screenshot" src="https://github.com/user-attachments/assets/59fd7341-59bb-45ac-b943-171d7166d5e5" />
 
@@ -48,6 +48,21 @@ The idea was for the player to have to push the cube in order to get up onto the
 This room is a step up in difficulty from the previous room as there are 2 guards in your way.
 
 <img width="1517" height="839" alt="Forge V1 Screenshot" src="https://github.com/user-attachments/assets/6b4912bf-e6a9-421e-b487-b2d1f6a9ddd3" />
+
+## Greenhouse
+
+The greenhouse is the fourth room of level 2 on the first floor.
+In this room, there is a less obvious way to progress than in the forge so you have to look around closer
+and then find your way up via parkour.
+There are 3 guards in this room, further increasing the difficulty.
+I will be adding patrol paths to guards like these that need them.
+
+<img width="1516" height="838" alt="Greenhouse V1 Screenshot" src="https://github.com/user-attachments/assets/0be47b9f-b11d-46c8-8d88-130c6afaaae6" />
+
+## 
+
+
+
 
 
 
