@@ -44,7 +44,9 @@ Just like the lobby, it is quite barren so I will be adding more decoration.
 ## Forge
 
 The forge is the third room of level 2 on the first floor.
+
 The idea was for the player to have to push the cube in order to get up onto the platform, however I realized that I put it too close and so you are actually able to get up without needing to push the block (This will be changed).
+
 This room is a step up in difficulty from the previous room as there are 2 guards in your way.
 
 <img width="1517" height="839" alt="Forge V1 Screenshot" src="https://github.com/user-attachments/assets/6b4912bf-e6a9-421e-b487-b2d1f6a9ddd3" />
@@ -52,15 +54,23 @@ This room is a step up in difficulty from the previous room as there are 2 guard
 ## Greenhouse
 
 The greenhouse is the fourth room of level 2 on the first floor.
+
 In this room, there is a less obvious way to progress than in the forge so you have to look around closer
 and then find your way up via parkour.
+
 There are 3 guards in this room, further increasing the difficulty.
+
 I will be adding patrol paths to guards like these that need them.
 
 <img width="1516" height="838" alt="Greenhouse V1 Screenshot" src="https://github.com/user-attachments/assets/0be47b9f-b11d-46c8-8d88-130c6afaaae6" />
 
-## 
+## Stairway
 
+This is the stairway to the second floor I will be making which will be more open than the first floor.
+
+There is a save point here so that if you die on the second floor, you don't have to go through the first floor again.
+
+<img width="1514" height="837" alt="Stairway V1 Screenshot" src="https://github.com/user-attachments/assets/14e9bc4c-038e-4759-be11-ccbfb287b8cc" />
 
 
 
