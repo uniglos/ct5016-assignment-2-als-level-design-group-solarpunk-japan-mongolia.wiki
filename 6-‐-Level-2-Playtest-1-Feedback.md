@@ -1,4 +1,4 @@
-These are the Level 2 results from the first playtest.
+Here is the Level 2 feedback from the first playtest.
 
 1.
 <img width="596" height="277" alt="image" src="https://github.com/user-attachments/assets/577d3498-540d-45d9-aa5d-9d369a9fbccf" />
