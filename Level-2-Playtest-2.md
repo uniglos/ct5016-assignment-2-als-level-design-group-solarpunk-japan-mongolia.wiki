@@ -1,6 +1,11 @@
 <img width="741" height="302" alt="image" src="https://github.com/user-attachments/assets/2fd3eccd-9cd8-4fd0-94ed-c4404c8327b6" />
 
+Most people said that the level was well balanced, however a decent amount of people said it was somewhat difficult.
+Later on in the feedback, it becomes clear what made it somewhat difficult to people.
+
 <img width="737" height="286" alt="image" src="https://github.com/user-attachments/assets/bdf84d78-5851-49f9-a8c3-d922ca8bf36c" />
+
+Almost everyone said that it was clear what you were supposed to do. The outliers may be because of some issues that haven't been resolved as of yet.
 
 <img width="741" height="246" alt="image" src="https://github.com/user-attachments/assets/3243aa96-8c54-4a51-9145-239698727770" />
 
