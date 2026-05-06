@@ -13,4 +13,18 @@ By hiding collectables across the level, it incentivizes players to explore outs
 This is a common trope in action-adventure games and something that can give a game more replayability as the player may not find all of them in one playthrough. 
 After this, the player finds a rope nearby and then is introduced to a mechanic where you must push a crate and jump on top to be able to climb up a wall.
 
-Overall, all of this shows that intrigue and incentivisation is important to make a successfully engaging action-adventure experience for players.    
+Overall, all of this shows that intrigue and incentivisation is important to make a successfully engaging action-adventure experience for players.
+
+## The Last of Us 
+According to The Last of Us Wiki, “The Last of Us is a third-person action-adventure survival horror video game developed by Naughty Dog. The game was released for the PlayStation 3 on June 14, 2013”. 
+ 
+As the game is by the same developers as the Uncharted games, it has a similar feeling, being very cinematic and heavily focusing on the story. 
+ 
+The game starts out with cutscenes and walking, introducing the world and how a zombie apocalypse has broken out and then the tragic death of Joel’s daughter before a 20-year time skip. We follow how Joel survives through the apocalypse. 
+ 
+One of the very first parts of gameplay involve having to find a ladder to progress, a simple mechanic but a good starting one to get the player a bit more involved after watching several cutscenes. Later, there is a doorway that is half boarded up from the top, forcing the player to figure out how to crouch. The environment itself teaches the player the mechanics of the game which makes for very well thought out level design. 
+ 
+There is a lot of crouching moving forward into the gameplay for stealth and ducking behind cover, so it’s an important mechanic to be taught early on and interesting how it’s taught without text on screen unlike other mechanics in the game like attacking and reloading. 
+The best kinds of tutorials are the ones that are as inexplicit as possible as a lot of text explaining things can make the player feel overwhelmed with information and things can be simplified when needed. 
+ 
+Making sure the player is engaged with the story is important and even more important after that is keeping them involved with mechanics that are utilized well throughout the game and taught effectively.    
