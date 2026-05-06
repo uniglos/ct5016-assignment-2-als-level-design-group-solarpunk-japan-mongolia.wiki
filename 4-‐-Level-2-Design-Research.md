@@ -11,4 +11,6 @@ This is practical reminder to the player of mechanics that were introduced earli
 The player is then met with a small area with a secret treasure hidden down in a hole. 
 By hiding collectables across the level, it incentivizes players to explore outside of the main path. 
 This is a common trope in action-adventure games and something that can give a game more replayability as the player may not find all of them in one playthrough. 
-After this, the player finds a rope nearby and then is introduced to a mechanic where you must push a crate and jump on top to be able to climb up a wall.  
+After this, the player finds a rope nearby and then is introduced to a mechanic where you must push a crate and jump on top to be able to climb up a wall.
+
+Overall, all of this shows that intrigue and incentivisation is important to make a successfully engaging action-adventure experience for players.    
