@@ -41,19 +41,29 @@ The level was further improved by replacing the box meshes with static meshes of
 ## Solarpunk 
 <img width="700" height="350" alt="image" src="https://github.com/user-attachments/assets/94e44bd5-79ee-45c9-be97-8fd0abdfe66c" />
 
-A element missing as the theme of Solarpunk. To combat this, the level introduced renewable energy sources such as wind turbines and a canal for hydro-engery.
+A element missing as the theme of Solarpunk. To combat this, the level introduced renewable energy sources such as wind turbines and a canal for hydro-energy. 
 
 ## Yurt
 <img width="700" height="350" alt="image" src="https://github.com/user-attachments/assets/493ca3e2-a9d0-4ff2-ad51-cf8f1048e975" />
 
+The Mongolian aspect was also missing from the level, so what was added were Yurt inspired buildings. These are dotted across the marketplace serving as governing buildings for the algae-canal maintenance or guard huts.
+
 ## Bullet Train
 <img width="700" height="350" alt="image" src="https://github.com/user-attachments/assets/5e743064-7f1b-436f-bf72-384d80f9dd39" />
+
+Atop the bridge, a blueprint for a bullet train has been added. Travelling over the player's head at tremendous speeds. As the train appears to be floating and an efficient transport it should lean towards the Japanese Solarpunk aesthetic. 
 
 ## Bo Staff
 <img width="700" height="350" alt="image" src="https://github.com/user-attachments/assets/5fd85592-baeb-4a56-9f00-5ee94cd67b87" />
 
+Added next was the bo staff pickup. This allows the player to jump higher when equipped, enabling them to reach an additional entrance to the Temple. The staff was chosen as an ancient Japanese weapon, lacking in technological upgrade as it is unlocked via the elderly lady.
+
 ## Window Entrance
 <img width="700" height="350" alt="image" src="https://github.com/user-attachments/assets/e50487f7-1ef6-4fd1-a6f1-5eb1d5f2ea47" />
 
+The window entrance is a hidden entrance the the following level, only accessible with the bo staff to gain height. This will take you to a different starting point for the second level. 
+
 ## Basement Entrance
 <img width="700" height="350" alt="image" src="https://github.com/user-attachments/assets/29320aa9-acef-4212-82d2-016bc0aba951" />
+
+Similarly to the window entrance, the basement entrance is an additional entrance point that requires a key to unlock. 
