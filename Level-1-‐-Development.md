@@ -67,3 +67,14 @@ The window entrance is a hidden entrance the the following level, only accessibl
 <img width="700" height="350" alt="image" src="https://github.com/user-attachments/assets/29320aa9-acef-4212-82d2-016bc0aba951" />
 
 Similarly to the window entrance, the basement entrance is an additional entrance point that requires a key to unlock. 
+
+## Watermill
+<img width="700" height="350" alt="image" src="https://github.com/user-attachments/assets/e32acdc8-2c23-46b9-bdd6-312dd3d57f18" />
+
+A watermill component was added to improve upon the Solarpunk aesthetic using an actor and rotating movement to simulate a functional algae-canal. 
+
+## Mountain
+<img width="700" height="350" alt="image" src="https://github.com/user-attachments/assets/582a2ba9-a84c-48d0-9329-c3f5c40e9423" />
+
+The mountain background is a typical characteristic of Japanese media. 
+
