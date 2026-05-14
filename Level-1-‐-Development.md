@@ -78,3 +78,8 @@ A watermill component was added to improve upon the Solarpunk aesthetic using an
 
 The mountain background is a typical characteristic of Japanese media. 
 
+## Temple Height
+<img width="1100" height="689" alt="image" src="https://github.com/user-attachments/assets/2fbb8c5e-5384-4ea5-93d8-5a5ff5b3d3cd" />
+<img width="935" height="568" alt="image" src="https://github.com/user-attachments/assets/9d2464af-66cb-4542-8093-83cf6b9e2a9a" />
+
+The number of stories of the Temple was increased to be seen over the bridge for the player at the start of the level as a clear target.
