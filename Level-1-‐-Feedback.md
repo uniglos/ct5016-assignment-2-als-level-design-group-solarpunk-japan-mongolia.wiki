@@ -76,3 +76,5 @@ A similar question was asked of the genre of the level where most players were u
 
 ## Conclusion
 The main take away from this feedback was to include better representation of the themes and genre, introducing yurts, Japanese architecture, solar panels, renewable energy sources and improved layout of the marketplace.
+
+# Informal Playtest
