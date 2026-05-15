@@ -11,7 +11,9 @@ Currently it's just a simple layout with empty rooms but next I will be adding t
 # Level 2 - V1
 
 There was a change of plan.
-After blocking out the layout for the rest of my initial design, I realized that for the first floor, it would play better as a more linear experience before opening up for the second floor.
+After blocking out the layout for the rest of my initial design, I realized that for the first floor, it would play better as a more linear experience before opening up for the second floor.*
+
+*(This would end up not being the case as I would shift to maintaining a fairly linear experience throughout the level to contrast with level 1.)
 
 <img width="1221" height="1206" alt="Floor 1 Screenshot" src="https://github.com/user-attachments/assets/59fd7341-59bb-45ac-b943-171d7166d5e5" />
 
