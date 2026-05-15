@@ -17,7 +17,7 @@ After blocking out the layout for the rest of my initial design, I realized that
 
 <img width="1221" height="1206" alt="Floor 1 Screenshot" src="https://github.com/user-attachments/assets/59fd7341-59bb-45ac-b943-171d7166d5e5" />
 
-## Lobby
+## V1 Lobby
 
 The lobby is the first room of level 2 on the first floor.
 
@@ -34,7 +34,7 @@ Currently you pick up the pistol from this table, however I'm planning for the p
 
 <img width="730" height="1206" alt="Weapon Table Screenshot" src="https://github.com/user-attachments/assets/cb2f76d4-1079-4bac-899a-b2be890a6ae0" />
 
-## Hallway
+## V1 Hallway
 
 The hallway is the second room of level 2 on the first floor.
 
@@ -44,7 +44,7 @@ Just like the lobby, it is quite barren so I will be adding more decoration.
 
 <img width="1516" height="852" alt="Hallway V1 Screenshot" src="https://github.com/user-attachments/assets/58beac06-a374-4812-81b0-5b96604411e5" />
 
-## Forge
+## V1 Forge
 
 The forge is the third room of level 2 on the first floor.
 
@@ -54,7 +54,7 @@ This room is a step up in difficulty from the previous room as there are 2 guard
 
 <img width="1517" height="839" alt="Forge V1 Screenshot" src="https://github.com/user-attachments/assets/6b4912bf-e6a9-421e-b487-b2d1f6a9ddd3" />
 
-## Greenhouse
+## V1 Greenhouse
 
 The greenhouse is the fourth room of level 2 on the first floor.
 
@@ -67,7 +67,7 @@ I will be adding patrol paths to guards like these that need them.
 
 <img width="1516" height="838" alt="Greenhouse V1 Screenshot" src="https://github.com/user-attachments/assets/0be47b9f-b11d-46c8-8d88-130c6afaaae6" />
 
-## Stairway
+## V1 Stairway
 
 This is the stairway to the second floor I will be making which will be more open than the first floor.
 
