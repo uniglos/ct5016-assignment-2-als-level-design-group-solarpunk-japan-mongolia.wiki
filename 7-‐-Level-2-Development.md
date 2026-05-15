@@ -8,8 +8,9 @@ Currently it's just a simple layout with empty rooms but next I will be adding t
 
 <img width="1894" height="853" alt="Lobby Screenshot" src="https://github.com/user-attachments/assets/0a3087e9-33c8-4cc9-8e18-f48794294351" />
 
-## Change Of Plan
+# Level 2 - V1
 
+There was a change of plan.
 After blocking out the layout for the rest of my initial design, I realized that for the first floor, it would play better as a more linear experience before opening up for the second floor.
 
 <img width="1221" height="1206" alt="Floor 1 Screenshot" src="https://github.com/user-attachments/assets/59fd7341-59bb-45ac-b943-171d7166d5e5" />
