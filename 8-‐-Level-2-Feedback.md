@@ -1,4 +1,4 @@
-## Playtest 1
+# Playtest 1
 
 Here is the Level 2 feedback from the first playtest.
 
@@ -37,7 +37,7 @@ Here is the Level 2 feedback from the first playtest.
 
 I will be taking this feedback into account when continuing development of level 2.
 
-## Playtest 2
+# Playtest 2
 
 <img width="741" height="302" alt="image" src="https://github.com/user-attachments/assets/2fd3eccd-9cd8-4fd0-94ed-c4404c8327b6" />
 
