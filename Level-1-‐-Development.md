@@ -79,7 +79,16 @@ A watermill component was added to improve upon the Solarpunk aesthetic using an
 The mountain background is a typical characteristic of Japanese media. 
 
 ## Temple Height
-<img width="1100" height="689" alt="image" src="https://github.com/user-attachments/assets/2fbb8c5e-5384-4ea5-93d8-5a5ff5b3d3cd" />
-<img width="935" height="568" alt="image" src="https://github.com/user-attachments/assets/9d2464af-66cb-4542-8093-83cf6b9e2a9a" />
+<img width="700" height="350" alt="image" src="https://github.com/user-attachments/assets/2fbb8c5e-5384-4ea5-93d8-5a5ff5b3d3cd" />
+<img width="700" height="350" alt="image" src="https://github.com/user-attachments/assets/9d2464af-66cb-4542-8093-83cf6b9e2a9a" />
 
 The number of stories of the Temple was increased to be seen over the bridge for the player at the start of the level as a clear target.
+
+## Hidden in Market
+<img width="700" height="350" alt="image" src="https://github.com/user-attachments/assets/f5dc09d3-c028-433b-b891-0be1cd25adda" />
+
+As opposed to typically using weapons against the patrolling guards, this level makes use of stealth and sneaking around as opposed to elimination. This reflects the character as more of a pacifist. This is done by the player being able to hide within the crowd of the market where the guards cannot see the player.
+
+## Audio
+Audio cues have been added to aid the player with their journey by explaining surroundings, expressing interest in their environment and interacting with other characters.
+Music has also been added, reflecting the Japanese/Mongolian theme as well as the stealthy, quiet actions the player will be taking.
