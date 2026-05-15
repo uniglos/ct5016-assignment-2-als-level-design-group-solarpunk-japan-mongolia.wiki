@@ -49,3 +49,23 @@ Eventually, Ren trips and drops the Naru Crystal which the samurai grunts take a
 Ren finds a weapon and makes his way to the Temple to retrieve what has been taken from him.
 Unfortunately he trips up and drops the scale which is then stolen by the samurai grunts who vanish into a crowd.
 Ren finds a weapon and makes his way to the Temple to retrieve what has been taken from him.
+
+END OF LEVEL 1.
+
+## Level 2
+Ren enters the temple through one of three entrances.
+If he takes the basement door or the upper floor window, he will start out with an assault rifle and if he takes the easier route of taking the front door, he will only find a pistol.
+Either way, he finds himself before a staff only door as his only way forward.
+You can be killed on sight for trespassing in Kairo city.
+But even knowing this, he must find the Naru crystal scale that was stolen from him, so he pushes on despite the dangers.
+Through a forge, a greenhouse, a worship room and a library he traverses until he reaches the grand spiral staircase.
+He climbs upwards, shooting down guards as he goes until he reaches the very top of the tower.
+The living quarters of Emperor Kaitzu.
+But nobody seems to be here.
+Ren sees his Naru crystal scale floating on a pedestal in the centre of the room.
+
+He steps forward to retrieve it...
+
+And just in that single moment, Emperor Kaitzu smashes through the glass ceiling and grabs it before Ren can reach it.
+
+END OF LEVEL 2.
