@@ -78,3 +78,33 @@ A similar question was asked of the genre of the level where most players were u
 The main take away from this feedback was to include better representation of the themes and genre, introducing yurts, Japanese architecture, solar panels, renewable energy sources and improved layout of the marketplace.
 
 # Informal Playtest
+## Objective
+<img width="701" height="262" alt="image" src="https://github.com/user-attachments/assets/cd6a4260-aecb-4703-9090-3959d87e931b" />
+
+75% of players found the objective clear. To endure it will be 100% if players, the audio will be clear to explain the objective with a clear view of the target location.
+
+## Old Lady
+<img width="702" height="291" alt="image" src="https://github.com/user-attachments/assets/f99c71bb-a2b4-41a4-97ee-65624d42170d" />
+<img width="573" height="150" alt="image" src="https://github.com/user-attachments/assets/34eb83d5-c053-46e3-b328-ee42f6b0a152" />
+
+75% of players also decided to help the old lady. The reasons for doing so were split between noticing her asking or thinking it was required. One player did say that they didn't want to help her. This appears to be a good split and not an issue due to lack of understanding her role or where she was.
+
+## Solarpunk
+<img width="788" height="257" alt="image" src="https://github.com/user-attachments/assets/d9d1d678-40b9-4466-bc8a-4bc3de9ae0f7" />
+
+
+
+## Japan
+<img width="783" height="245" alt="image" src="https://github.com/user-attachments/assets/355311e9-057c-459c-be55-f0fca818a997" />
+
+## Mongolia
+<img width="784" height="251" alt="image" src="https://github.com/user-attachments/assets/11f1f734-d6c4-4bf9-a846-c29241971758" />
+
+## Weapons
+<img width="734" height="293" alt="image" src="https://github.com/user-attachments/assets/3ae5af22-51e0-4714-97ad-9fbb71b1899a" />
+
+## Routes
+<img width="745" height="265" alt="image" src="https://github.com/user-attachments/assets/44aee55a-14dd-44e4-a66e-913d6285379f" />
+
+
+## Conclusion
