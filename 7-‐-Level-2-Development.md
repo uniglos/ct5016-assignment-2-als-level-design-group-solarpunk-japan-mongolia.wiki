@@ -1,10 +1,6 @@
 Here I will be documenting the development of level 2.
 
-Started out by blocking out the basic rooms.
-
-Made the central room with a pillar in the middle and doors for each room.
-
-Currently it's just a simple layout with empty rooms but next I will be adding to these rooms based on the top down map.
+Started out by blocking out the basic rooms. <br> Made the central room with a pillar in the middle and doors for each room. <br> Currently it's just a simple layout with empty rooms but next I will be adding to these rooms based on the top down map.
 
 <img width="1894" height="853" alt="Lobby Screenshot" src="https://github.com/user-attachments/assets/0a3087e9-33c8-4cc9-8e18-f48794294351" />
 
@@ -126,6 +122,93 @@ Here is where the level ended for the V2 playtest, right after the worship room.
 <img width="1513" height="843" alt="End Of V2 Playtest" src="https://github.com/user-attachments/assets/339854ab-f03e-43cc-9f33-584660d8181a" />
 
 # Level 2 - V3
+
+I brought over the Japanese gate and the wind turbines from level 1 to add more cohesion with the view <br> when looking out of the very few windows that there are.
+
+<img width="970" height="840" alt="V3 Exterior" src="https://github.com/user-attachments/assets/2c4f8459-6165-482a-b0b1-63ced3eeb10a" />
+
+Not a lot changed with the rooms already seen in the previous versions.
+
+<img width="1512" height="848" alt="Lobby V3" src="https://github.com/user-attachments/assets/a1b35391-a062-433a-8620-dddb14df3592" />
+
+<img width="1513" height="853" alt="Hallway V3" src="https://github.com/user-attachments/assets/dfe1c3e1-6f0b-4a3c-acd2-3a250643c9aa" />
+
+<img width="1513" height="850" alt="Forge V3" src="https://github.com/user-attachments/assets/952d8882-423b-4de6-baef-e9fbed5b4afc" />
+
+<img width="1513" height="848" alt="Greenhouse V3" src="https://github.com/user-attachments/assets/7360e4a1-7472-42ee-acc6-4af6c24ecf07" />
+
+I replaced the boxes in the worship room with these sleek futuristic looking tables I put together with simple geometry.
+They also appear elsewhere with blue and yellow glowing material in the middle too.
+
+<img width="1510" height="848" alt="Worship Room V3" src="https://github.com/user-attachments/assets/06e2c313-8daf-4581-ba08-7c25c4f759bb" />
+
+<br> Here are the new rooms in V3!
+
+# Library
+
+Before heading into the library, it's important for the player to pick up an assault rifle if they don't already have one. <b> There are a bunch more guards than in the previous rooms.
+
+<img width="860" height="832" alt="Assault Rifle Table" src="https://github.com/user-attachments/assets/b912af28-bbf1-4ba5-9ed1-a0d21cf17e04" />
+
+<img width="1508" height="844" alt="Library" src="https://github.com/user-attachments/assets/55f5519b-6543-490a-8691-3a09885e7318" />
+
+This ammo incentivizes the player to kill the guard in front of it.
+
+<img width="626" height="848" alt="Library Ammo" src="https://github.com/user-attachments/assets/54047b1d-a2cc-4f1d-9f46-7724e6de4cd8" />
+
+<img width="1509" height="843" alt="Library_1" src="https://github.com/user-attachments/assets/49a2f598-352e-43fb-b4de-82ffc1e3cbd3" />
+
+<img width="1511" height="846" alt="Library_2" src="https://github.com/user-attachments/assets/15c93dbb-2aca-4c01-9991-7fe6bb54ae76" />
+
+There are lots of guards hiding behind bookshelves as cover.
+
+<img width="768" height="833" alt="Library_3" src="https://github.com/user-attachments/assets/eefd8aad-476b-4b1c-9341-9e6984f79952" />
+
+These waist high covers in the form of bookshelves are inspired by games such as The Last Of Us, which I researched for this assignment.
+A lot of cover like this was used in the gameplay that I'd watched.
+
+<img width="569" height="690" alt="Library_4" src="https://github.com/user-attachments/assets/dc7dadb6-7953-4b9f-b4a8-44081a6ea60b" />
+
+# Long Spiral Stairs Room
+
+A long wide spiral staircase going up as guards shoot you from the middle makes for a quite difficult room, <br> fitting for the last active room. 
+
+<img width="1509" height="848" alt="Long Spiral Stairs Room" src="https://github.com/user-attachments/assets/b8a35eed-7d9f-41b3-8e61-0ee16c8142a7" />
+
+<img width="1511" height="847" alt="Long Spiral Stairs Room_1" src="https://github.com/user-attachments/assets/96052152-4f36-4a0a-8393-3cc79d4be6a7" />
+
+# Ending Room
+
+This is the last room where if I had more time, I would've figured out how to make a cutscene play when you enter and then end the level.
+
+I modelled and made a texture for the Naru crystal scale on display in this room. <br> It's the scale of a giant crystal dragon with the power of the sun and so going for bright yellow/orange colours felt like the best bet.
+
+<img width="1509" height="848" alt="Ending Room" src="https://github.com/user-attachments/assets/13ff96e5-4ec9-4a10-88cc-2b863f025a34" />
+
+<img width="1510" height="845" alt="Ending Room_1" src="https://github.com/user-attachments/assets/c308afd6-d8ad-4978-b9e0-fc70209feb30" />
+
+<img width="1513" height="849" alt="Ending Room_2" src="https://github.com/user-attachments/assets/a77c72b4-a958-4fb0-b802-1d74341db2f5" />
+
+# Upper & Lower Entrances
+
+Unfortunately I didn't have enough time to really flesh out these rooms without running out of time to do all of this documentation, <br>
+but these rooms are the ways that the player enters the temple from level 1 when they either go through the second floor window or the basement hatch after collecting the key. <br> I did have time to add tables with assault rifles so that's a positive they both offer.
+
+<img width="1509" height="844" alt="Upper Entrance" src="https://github.com/user-attachments/assets/79750b86-318f-49e1-8ccd-5259f5bf2bb7" />
+
+<img width="1509" height="848" alt="Upper Entrance_1" src="https://github.com/user-attachments/assets/7151131c-9bba-4fe4-94b0-7768fd72c058" />
+
+<img width="1511" height="847" alt="Lower Entrance" src="https://github.com/user-attachments/assets/213367e6-5d76-4971-ab13-98598b4f9282" />
+
+
+
+
+
+
+
+
+
+
 
 
 
