@@ -58,7 +58,7 @@ If he takes the basement door or the upper floor window, he will start out with 
 Either way, he finds himself before a staff only door as his only way forward.
 You can be killed on sight for trespassing in Kairo city.
 But even knowing this, he must find the Naru crystal scale that was stolen from him, so he pushes on despite the dangers.
-Through a forge, a greenhouse, a worship room and a library he traverses until he reaches the grand spiral staircase.
+Through a forge, a greenhouse, a worship room and a library he traverses, defeating several guards until he reaches the grand spiral staircase.
 He climbs upwards, shooting down guards as he goes until he reaches the very top of the tower.
 The living quarters of Emperor Kaitzu.
 But nobody seems to be here.
