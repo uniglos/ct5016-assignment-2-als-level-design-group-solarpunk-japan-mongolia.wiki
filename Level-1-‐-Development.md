@@ -91,4 +91,5 @@ As opposed to typically using weapons against the patrolling guards, this level 
 
 ## Audio
 Audio cues have been added to aid the player with their journey by explaining surroundings, expressing interest in their environment and interacting with other characters.
+
 Music has also been added, reflecting the Japanese/Mongolian theme as well as the stealthy, quiet actions the player will be taking.
