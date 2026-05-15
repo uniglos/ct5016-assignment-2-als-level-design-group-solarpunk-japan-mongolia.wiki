@@ -92,19 +92,28 @@ The main take away from this feedback was to include better representation of th
 ## Solarpunk
 <img width="788" height="257" alt="image" src="https://github.com/user-attachments/assets/d9d1d678-40b9-4466-bc8a-4bc3de9ae0f7" />
 
-
+The rating of the solarpunk representation hit a 3.75 out of 5. This will be due to the renewable energy sources like the wind turbines and water mills as well as the many solar panels. This area could be improved upon with more greenery.
 
 ## Japan
 <img width="783" height="245" alt="image" src="https://github.com/user-attachments/assets/355311e9-057c-459c-be55-f0fca818a997" />
 
+The Japanese  element was well represented it seems with a rating of 4.5 out of 5, largely due to the temples.
+
 ## Mongolia
 <img width="784" height="251" alt="image" src="https://github.com/user-attachments/assets/11f1f734-d6c4-4bf9-a846-c29241971758" />
+
+With the Mongolian elements, the level had a rating of 3.25 out of 5, mostly due to the fact that the primary Mongolian element were yurts.
 
 ## Weapons
 <img width="734" height="293" alt="image" src="https://github.com/user-attachments/assets/3ae5af22-51e0-4714-97ad-9fbb71b1899a" />
 
+This group of people struggled a bit more with a lack of weapons. Perhaps the pistol should be more obvious.
+
 ## Routes
 <img width="745" height="265" alt="image" src="https://github.com/user-attachments/assets/44aee55a-14dd-44e4-a66e-913d6285379f" />
 
+50% of people found the additional entrances will the other 50% was split between not finding it or unsure.
 
 ## Conclusion
+
+The overall layout and objective of the level where consistently liked by players and the level should focus on representative elements to better show the themes.
